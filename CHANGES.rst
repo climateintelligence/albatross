@@ -1,6 +1,12 @@
 Changes
 *******
 
+0.2.1 (2026-12)
+===============
+
+* Target season: up to six consecutive months, starting in any month (previously ending at
+  most in March of the following year).
+
 0.2.0 (2026-11)
 ===============
 

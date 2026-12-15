@@ -334,10 +334,9 @@ class Drought(Process):
         super().__init__(
             self._handler,
             identifier="drought",
-            title="Albatross: a climate service for seasonal forecasts of hydroclimatic variables",
-            abstract="Seasonal forecast of a user-supplied hydroclimatic variable from global predictor "
-                     "fields (generalized NIPA), with leave-one-out skill against climatology and maps "
-                     "of the predictor regions.",
+            title="Albatross: seasonal forecasts from climate teleconnections",
+            abstract="Teleconnection-based seasonal forecasting of a user-defined hydroclimatic target, "
+                "with cross-validated skill and diagnostic maps of the predictor regions.",
             metadata=[
                 Metadata("PyWPS", "https://pywps.org/"),
                 Metadata("Birdhouse", "http://bird-house.github.io/"),
