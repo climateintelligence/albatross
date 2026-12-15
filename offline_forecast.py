@@ -245,7 +245,7 @@ def main():
                     help="folder where the NOAA file is stored (default: $ALBATROSS_DATA_DIR or ~/data)")
     ap.add_argument("--field", help="existing NetCDF file to use instead of the one in --data-dir")
     ap.add_argument("--url", help="alternative download URL (e.g. a mirror)")
-    ap.add_argument("--target-months", required=True, help="e.g. 10,11,12 (up to 15 = March of the following year)")
+    ap.add_argument("--target-months", required=True, help="e.g. 10,11,12 (up to six months; months of the following year from 13)")
     ap.add_argument("--year", type=int, required=True, help="year of the target season")
     ap.add_argument("--check", help="forecast.csv returned by the service, for comparison")
     a = ap.parse_args()

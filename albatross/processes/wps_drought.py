@@ -235,8 +235,9 @@ class Drought(Process):
             LiteralInput(
                 identifier="month",
                 title="Target season",
-                abstract="Comma-separated consecutive months, e.g. 3,4,5 for March-May. Months of "
-                         "the following year are numbered 13-15, e.g. 11,12,13,14,15 for November-March.",
+                abstract="Comma-separated consecutive months, e.g. 3,4,5 for March-May, up to six "
+                         "months. Months of the following year are numbered from 13, e.g. "
+                         "11,12,13,14,15 for November-March.",
                 data_type="string",
             ),
             LiteralInput(
@@ -357,10 +358,10 @@ class Drought(Process):
         # -------------------------
         glo_var_name = (_opt(request, "glo_var_name") or "sst").lower()
         months = [int(m) for m in request.inputs["month"][0].data.split(",")]
-        if (not 1 <= months[0] <= 12 or months[-1] > 15
+        if (not 1 <= months[0] <= 12 or len(months) > 6
                 or any(b - a != 1 for a, b in zip(months, months[1:]))):
-            raise ValueError("Target months must be consecutive, start in 1-12 and end at most "
-                            "in 15 (March of the following year), e.g. 4,5,6 or 11,12,13,14,15.")
+            raise ValueError("Target months must be consecutive, start in 1-12 and span at most "
+                            "six months, e.g. 4,5,6 or 11,12,13,14,15.")
         aggregation = (_opt(request, "aggregation") or "mean").lower()
         M = int(_opt(request, "phase_mode") or 1)
         indicator = _opt(request, "indicator")

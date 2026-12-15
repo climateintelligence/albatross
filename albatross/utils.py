@@ -199,6 +199,8 @@ def int_to_month():
         13: 'Jan',
         14: 'Feb',
         15: 'Mar',
+        16: 'Apr',
+        17: 'May',
     }
     return i2m
 
@@ -347,6 +349,8 @@ def lag_to_month():
         13: '01',
         14: '02',
         15: '03',
+        16: '04',
+        17: '05',
     }
     return d
 

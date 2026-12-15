@@ -33,8 +33,8 @@ The inputs are listed in the order of the web interface. Only the first two are 
 +===============================================+=============================================================================+
 | Target variable                               | Plain-text file (upload or URL) with the monthly target series; see below.  |
 +-----------------------------------------------+-----------------------------------------------------------------------------+
-| Target season                                 | Comma-separated consecutive months, e.g. ``3,4,5``; months of the           |
-|                                               | following year are 13-15, e.g. ``11,12,13,14,15`` for November-March.       |
+| Target season                                 | Up to six comma-separated consecutive months, e.g. ``3,4,5``; months of the |
+|                                               | following year are numbered from 13, e.g. ``11,12,13,14,15`` for Nov-Mar.   |
 +-----------------------------------------------+-----------------------------------------------------------------------------+
 | Temporal aggregation                          | ``mean`` (default) or ``sum`` of the monthly values over the season.        |
 +-----------------------------------------------+-----------------------------------------------------------------------------+

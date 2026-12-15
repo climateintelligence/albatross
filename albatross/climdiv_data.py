@@ -81,7 +81,7 @@ def create_kwgroups(debug=False, climdata_startyr=1871, n_yrs=145,
     # _Check a few things
 
     assert climdata_months[0] >= 1, 'Divisonal data can only wrap to the following year'
-    assert climdata_months[-1] <= 15, 'DJFM (i.e. [12, 13, 14, 15]) is the biggest wrap allowed'
+    assert climdata_months[-1] <= 17, 'DJFMAM (i.e. [12, 13, 14, 15, 16, 17]) is the biggest wrap allowed'
 
     # _Following block sets the appropriate start month for the SST and SLP fields
     # _based on the input climdata_months and the specified lags
