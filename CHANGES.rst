@@ -1,13 +1,7 @@
 Changes
 *******
 
-0.2.1 (2026-12)
-===============
-
-* Target season: up to six consecutive months, starting in any month (previously ending at
-  most in March of the following year).
-
-0.2.0 (2026-11)
+0.2.0 (2026-12)
 ===============
 
 * Generalized NIPA: configurable climate index and number of phases (1-4), and SST, SLP or
@@ -22,6 +16,8 @@ Changes
 * SST from ERSST v6; SLP and Z500 from the NCEP/NCAR Reanalysis 1 (no longer updated after
   February 2026).
 * offline_forecast.py: applies a model returned by the service offline.
+* Target season: up to six consecutive months, starting in any month.
+* Synthetic target file (albatross/data/target_template.txt) as a template for the input format.
 
 0.1.0 (2023-10-11)
 ==================
