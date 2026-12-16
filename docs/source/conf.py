@@ -111,8 +111,8 @@ master_doc = "index"
 
 # General information about the project.
 project = "Albatross"
-copyright = "2023, Matteo Guillani"
-author = "Matteo Guillani"
+copyright = "2023-2026, Giulio Palcic, Matteo Giuliani, Guido Ascenso, Claudia Bertini, Carsten Ehbrecht, Nils Hempelmann, Andrea Castelletti"
+author = "Giulio Palcic, Matteo Giuliani, Guido Ascenso, Claudia Bertini, Carsten Ehbrecht, Nils Hempelmann, Andrea Castelletti"
 
 # The version info for the project you're documenting, acts as replacement
 # for |version| and |release|, also used in various other places throughout
@@ -206,7 +206,7 @@ latex_documents = [
         master_doc,
         "albatross.tex",
         "Albatross Documentation",
-        "Matteo Guillani",
+        author,
         "manual",
     ),
 ]

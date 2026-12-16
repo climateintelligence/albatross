@@ -5,9 +5,14 @@ Credits
 Development Lead
 ----------------
 
-* Matteo Guillani <clint-wp8@polimi.it>
+* Giulio Palcic
 
 Contributors
 ------------
 
-None yet. Why not be the first?
+* Matteo Giuliani
+* Guido Ascenso
+* Claudia Bertini
+* Carsten Ehbrecht
+* Nils Hempelmann
+* Andrea Castelletti
