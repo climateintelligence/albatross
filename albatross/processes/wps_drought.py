@@ -360,7 +360,7 @@ class Drought(Process):
         if (not 1 <= months[0] <= 12 or len(months) > 6
                 or any(b - a != 1 for a, b in zip(months, months[1:]))):
             raise ValueError("Target months must be consecutive, start in 1-12 and span at most "
-                            "six months, e.g. 4,5,6 or 11,12,13,14,15.")
+                            "six months (e.g. 4,5,6 or 11,12,13,14,15).")
         aggregation = (_opt(request, "aggregation") or "mean").lower()
         M = int(_opt(request, "phase_mode") or 1)
         indicator = _opt(request, "indicator")
