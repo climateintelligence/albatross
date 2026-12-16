@@ -60,9 +60,9 @@ Target file format
 - second line: first and last year of the record, separated by a space;
 - one line per year with the twelve monthly values, January to December.
 
-Incomplete years are completed with ``NaN`` or a missing-value code (<= -99). The target
-files of the two case studies of the paper, ``Java_saobs.txt`` and ``APGD_Como_ppt.txt``,
-are in ``albatross/data`` and can be used as templates.
+Incomplete years are completed with ``NaN`` or a missing-value code (<= -99). A synthetic
+example, ``target_template.txt``, and the target file of the Java case study of the paper,
+``Java_saobs.txt``, are in ``albatross/data`` and can be used as templates.
 
 Outputs
 =======

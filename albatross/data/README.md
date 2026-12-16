@@ -1,17 +1,17 @@
 # Data shipped with Albatross
 
-## Target series of the case studies
+## Target series
 
-These are the target files used in the paper. They also serve as templates for the
-format of the **Target variable** input.
+Examples of the format of the **Target variable** input. `Java_saobs.txt` is the target
+of the Java case study of the paper; the target of the Lake Como case study is not
+distributed, as the terms of use of APGD do not allow it.
 
 | File | Content | Source |
 |---|---|---|
 | `Java_saobs.txt` | Monthly area-mean precipitation over the island of Java (mm/month), 1981-2010 | SA-OBS v2.0 (BMKG / KNMI) |
-| `APGD_Como_ppt.txt` | Monthly area-mean precipitation over the Lake Como basin closed at the Olginate dam, 1971-2019 | APGD v2.0 (MeteoSwiss) |
+| `target_template.txt` | Synthetic monthly series, 1991-2020, with missing values in the last months | none (format template only) |
 
-The series are derived from the original datasets and are subject to the terms of use of
-their providers.
+`Java_saobs.txt` is derived from SA-OBS and is subject to the terms of use of its provider.
 
 ## Target file format
 
