@@ -44,7 +44,7 @@ Run quick tests (skip slow and online):
 
 .. code-block:: console
 
-    $ pytest -m 'not slow and not online'"
+    $ pytest -m 'not slow and not online'
 
 Run all tests:
 
@@ -98,11 +98,11 @@ Bump a new version
 
 Make a new version of Albatross in the following steps:
 
-* Make sure everything is commit to GitHub.
-* Update ``CHANGES.rst`` with the next version.
-* Dry Run: ``bumpversion --dry-run --verbose --new-version 0.8.1 patch``
-* Do it: ``bumpversion --new-version 0.8.1 patch``
-* ... or: ``bumpversion --new-version 0.9.0 minor``
+* Make sure everything is committed to GitHub.
+* Update ``CHANGES.rst`` with the next version and commit it (bumpversion requires a clean working directory).
+* Dry Run: ``bumpversion --dry-run --verbose --new-version 0.2.1 patch``
+* Do it: ``bumpversion --new-version 0.2.1 patch``
+* ... or: ``bumpversion --new-version 0.3.0 minor``
 * Push it: ``git push``
 * Push tag: ``git push --tags``
 
